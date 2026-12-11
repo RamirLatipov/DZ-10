@@ -4,9 +4,7 @@ class Program
     static void Main()
     {
         Console.OutputEncoding = Encoding.UTF8;
-        Lab12Examples.Accounts();
-        Lab12Examples.Fractions();
-        Lab12Examples.ComplexNumbers();
+        Console.WriteLine("Домашнее задание 12.2" );
         Lab12Examples.Books();
     }
 }
