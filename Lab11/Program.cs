@@ -4,7 +4,7 @@ class Program
     static void Main()
     {
         Console.OutputEncoding = Encoding.UTF8;
-        Lab11Examples.BankFactoryExample();
+        Console.WriteLine("Домашнее задание 11.2" );
         Lab11Examples.BuildingFactoryExample();
     }
 }
